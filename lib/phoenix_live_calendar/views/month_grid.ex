@@ -270,8 +270,7 @@ defmodule PhoenixLiveCalendar.Views.MonthGrid do
                 ]}
                 title={dot.title}
                 aria-hidden="true"
-              >
-              </span>
+              ></span>
             </div>
 
             <%!-- All events: multi-day first, then single-day. Multi-day bars

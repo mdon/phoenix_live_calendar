@@ -355,8 +355,7 @@ defmodule PhoenixLiveCalendar.CalendarComponent do
               PhoenixLiveCalendar.Theme.bg(layer.color)
             ]}
             aria-hidden="true"
-          >
-          </span>
+          ></span>
           {layer.label}
         </button>
       </div>

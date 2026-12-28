@@ -87,8 +87,7 @@ defmodule PhoenixLiveCalendar.Widgets do
             <span
               class={["cal-event-dot w-2 h-2 rounded-full flex-shrink-0", event_dot(event)]}
               aria-hidden="true"
-            >
-            </span>
+            ></span>
             <span class="cal-widget-title flex-1 min-w-0 truncate font-medium">
               {event.title || "(No title)"}
             </span>
@@ -156,8 +155,7 @@ defmodule PhoenixLiveCalendar.Widgets do
                 :for={event <- events}
                 class={["cal-event-dot w-1 h-1 rounded-full", event_dot(event)]}
                 aria-hidden="true"
-              >
-              </span>
+              ></span>
             <% events -> %>
               <span class="text-[0.55rem] leading-none text-base-content/60">
                 +{length(events)}
@@ -231,8 +229,7 @@ defmodule PhoenixLiveCalendar.Widgets do
           ]
         }
         title={activity_title(day, Map.get(@classes, day))}
-      >
-      </span>
+      ></span>
     </div>
     """
   end
@@ -308,8 +305,7 @@ defmodule PhoenixLiveCalendar.Widgets do
           day == @today && "ring-1 ring-primary"
         ]}
         title={activity_title(day, Map.get(@classes, day))}
-      >
-      </span>
+      ></span>
     </div>
     """
   end

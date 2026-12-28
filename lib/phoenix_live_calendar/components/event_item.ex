@@ -187,8 +187,7 @@ defmodule PhoenixLiveCalendar.Components.EventItem do
             priority_dot_class(@event)
           ]}
           aria-hidden="true"
-        >
-        </span>
+        ></span>
         <span
           :if={@event.badge}
           class="cal-event-badge text-[0.6rem] font-bold uppercase px-1 rounded bg-base-content/10"
@@ -231,8 +230,7 @@ defmodule PhoenixLiveCalendar.Components.EventItem do
         :if={@content == :inline and @event.priority in [:high, :urgent]}
         class={["cal-event-priority w-1.5 h-1.5 rounded-full flex-shrink-0", priority_dot_class(@event)]}
         aria-hidden="true"
-      >
-      </span>
+      ></span>
 
       <%!-- Badge (e.g., "NEW", "APPROVED", custom text) --%>
       <span

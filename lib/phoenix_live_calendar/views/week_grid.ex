@@ -177,8 +177,7 @@ defmodule PhoenixLiveCalendar.Views.WeekGrid do
                 class={["cal-heat-dot w-1.5 h-1.5 rounded-full", heat_dot.class]}
                 title={heat_dot.title}
                 aria-hidden="true"
-              >
-              </span>
+              ></span>
             </div>
             <%!-- Day marker chips: the zoomed views have header room for them --%>
             <div

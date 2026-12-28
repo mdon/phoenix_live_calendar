@@ -118,8 +118,7 @@ defmodule PhoenixLiveCalendar.Components.MiniCalendar do
                     mini_dot(Map.get(@markers_by_date, date, []))
                   ]}
                   aria-hidden="true"
-                >
-                </span>
+                ></span>
               </div>
 
               <%!-- Event dots: a whisker of space below the date (a negative
